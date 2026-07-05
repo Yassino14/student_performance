@@ -1,0 +1,11 @@
+student_id,gender,age,study_time,absences,math_score,reading_score,writing_score
+1,Male,16,2,4,70,75,72
+2,Female,17,3,2,85,88,87
+3,Male,15,4,6,65,70,68
+4,Female,16,2,1,90,92,91
+5,Male,17,3,5,75,78,76
+6,Female,15,5,3,95,97,96
+7,Male,16,2,7,60,65,62
+8,Female,17,4,2,88,90,89
+9,Male,15,3,4,72,74,73
+10,Female,16,5,1,92,94,93
